@@ -1,0 +1,7 @@
+{
+  "package": "flee-facility-script",
+  "target": "Flee the Facility",
+  "version": "v1.7.2",
+  "arch": "x86_64",
+  "salt": "3d445f"
+}
